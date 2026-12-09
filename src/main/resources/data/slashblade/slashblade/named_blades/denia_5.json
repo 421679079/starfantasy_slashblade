@@ -1,0 +1,30 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:sweeping",
+      "lvl": 10
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    }
+  ],
+  "name": "slashblade:denia_5",
+  "properties": {
+    "attack_base": 10.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:bubbles_and_baits",
+    "special_effects": [
+      "star_fantasy:we_who_question"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/denia/denia_5.obj",
+    "summon_sword_color": 16758725,
+    "texture": "slashblade:model/named/denia/denia_5.png"
+  }
+}

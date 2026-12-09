@@ -1,0 +1,39 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:march7th_4",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:nether_star"
+    },
+    "B": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:march7th_3",
+        "refine": 200
+      }
+    },
+    "C": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "D": {
+      "item": "minecraft:beacon"
+    },
+    "E": {
+      "item": "minecraft:conduit"
+    },
+    "F": {
+      "item": "minecraft:elytra"
+    }
+  },
+  "pattern": [
+    "FAF",
+    "EBE",
+    "DCD"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

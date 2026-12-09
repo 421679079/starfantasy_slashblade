@@ -1,0 +1,43 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:march7th_1",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "slashblade:slashblade"
+    },
+    "B": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "minecraft:gold_ingot"
+    },
+    "D": {
+      "item": "minecraft:copper_ingot"
+    },
+    "E": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "F": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "G": {
+      "item": "minecraft:redstone"
+    },
+    "H": {
+      "item": "minecraft:quartz"
+    },
+    "J": {
+      "item": "minecraft:feather"
+    }
+  },
+  "pattern": [
+    "BCD",
+    "EAF",
+    "GHJ"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

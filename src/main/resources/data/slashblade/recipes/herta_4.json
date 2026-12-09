@@ -1,0 +1,41 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:herta_4",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:herta_3"
+      }
+    },
+    "A": {
+      "item": "minecraft:nether_star"
+    },
+    "F": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "V": {
+      "item": "minecraft:beacon"
+    },
+    "G": {
+      "item": "minecraft:conduit"
+    },
+    "E": {
+      "item": "minecraft:elytra"
+    },
+    "I": {
+      "item": "minecraft:dragon_head"
+    }
+  },
+  "pattern": [
+    "AFA",
+    "VSG",
+    "EIE"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

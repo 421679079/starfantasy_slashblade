@@ -1,0 +1,48 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:cyrene_3",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:cyrene_2",
+        "refine": 50
+      }
+    },
+    "I": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "L": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "A": {
+      "item": "minecraft:shulker_shell"
+    },
+    "N": {
+      "item": "minecraft:dragon_breath"
+    },
+    "U": {
+      "item": "minecraft:echo_shard"
+    },
+    "C": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "M": {
+      "item": "minecraft:end_crystal"
+    },
+    "F": {
+      "item": "minecraft:sculk_catalyst"
+    }
+  },
+  "pattern": [
+    "ILA",
+    "NSU",
+    "CMF"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

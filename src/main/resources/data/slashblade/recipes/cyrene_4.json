@@ -1,0 +1,42 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:cyrene_4",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:cyrene_3",
+        "refine": 200
+      }
+    },
+    "F": {
+      "item": "minecraft:nether_star"
+    },
+    "Q": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "I": {
+      "item": "minecraft:beacon"
+    },
+    "H": {
+      "item": "minecraft:conduit"
+    },
+    "G": {
+      "item": "minecraft:elytra"
+    },
+    "P": {
+      "item": "minecraft:dragon_head"
+    }
+  },
+  "pattern": [
+    "FQI",
+    "HSH",
+    "GPG"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

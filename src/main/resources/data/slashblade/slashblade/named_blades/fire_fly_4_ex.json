@@ -1,0 +1,20 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "name": "slashblade:fire_fly_4_ex",
+  "properties": {
+    "attack_base": 9.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:x_drive_ex",
+    "special_effects": [
+      "star_fantasy:double_slash_ex"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/fire_fly.obj",
+    "summon_sword_color": 3468741,
+    "texture": "slashblade:model/fire_fly.png"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:bane_of_arthropods",
+      "lvl": 6
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    }
+  ],
+  "item": "slashblade:slashblade",
+  "name": "slashblade:fire_fly_2",
+  "properties": {
+    "attack_base": 7.0,
+    "max_damage": 200,
+    "special_effects": [
+      "star_fantasy:double_slash"
+    ],
+    "slash_art": "star_fantasy:one_drive",
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 3468741,
+    "texture": "slashblade:model/fire_fly_2.png"
+  }
+}

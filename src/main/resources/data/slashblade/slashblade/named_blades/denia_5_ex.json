@@ -1,0 +1,20 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "name": "slashblade:denia_5_ex",
+  "properties": {
+    "attack_base": 10.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:final_art",
+    "special_effects": [
+      "star_fantasy:banquet_ex"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/denia/denia_5_ex.obj",
+    "summon_sword_color": 139,
+    "texture": "slashblade:model/named/denia/denia_5_ex.png"
+  }
+}

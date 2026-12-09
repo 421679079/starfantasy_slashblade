@@ -1,0 +1,31 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 10
+    },
+    {
+      "id": "minecraft:smite",
+      "lvl": 10
+    }
+  ],
+  "name": "slashblade:march7th_4",
+  "properties": {
+    "attack_base": 7.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:sakura_end_final",
+    "special_effects": [
+      "star_fantasy:percent_hp_damage",
+      "star_fantasy:wither_drive_ex"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 21503,
+    "texture": "slashblade:model/march7th_4.png"
+  }
+}

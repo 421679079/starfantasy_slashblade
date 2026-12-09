@@ -1,0 +1,30 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    },
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 7
+    }
+  ],
+  "name": "slashblade:miyabi_3",
+  "properties": {
+    "attack_base": 9.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:sector_slash_drive_ex",
+    "special_effects": [
+      "star_fantasy:explosion_sword"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 21503,
+    "texture": "slashblade:model/miyabi_3.png"
+  }
+}

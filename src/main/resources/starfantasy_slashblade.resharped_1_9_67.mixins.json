@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_17",
+  "package": "com.starfantasy.slashart.compat.resharped.v1967.mixin",
+  "plugin": "com.starfantasy.slashart.compat.resharped.v1967.BladeLightingMixinPlugin",
+  "refmap": "starfantasy_slashblade.refmap.json",
+  "client": [
+    "BladeLightingMixin"
+  ]
+}

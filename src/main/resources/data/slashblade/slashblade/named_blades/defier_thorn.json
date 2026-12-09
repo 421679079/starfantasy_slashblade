@@ -1,0 +1,34 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:sweeping",
+      "lvl": 8
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 10
+    },
+    {
+      "id": "minecraft:power",
+      "lvl": 10
+    }
+  ],
+  "name": "slashblade:defier_thorn",
+  "properties": {
+    "attack_base": 10.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:bear_their_names",
+    "special_effects": [
+      "star_fantasy:carve_my_forms"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/defier_thorn.obj",
+    "summon_sword_color": 6737151,
+    "texture": "slashblade:model/defier_thorn.png"
+  }
+}

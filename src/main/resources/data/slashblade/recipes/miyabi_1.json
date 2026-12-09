@@ -1,0 +1,37 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:miyabi_1",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "item": "slashblade:slashblade"
+    },
+    "F": {
+      "item": "minecraft:iron_ingot"
+    },
+    "K": {
+      "item": "minecraft:gold_ingot"
+    },
+    "N": {
+      "item": "minecraft:copper_ingot"
+    },
+    "P": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "C": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "G": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    "FKN",
+    "PSP",
+    "CGC"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

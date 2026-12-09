@@ -1,0 +1,61 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:defier_thorn",
+  "category": "equipment",
+  "pattern": [
+    "CRE",
+    "BDN",
+    "TWM"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:conduit"
+    },
+    "R": {
+      "item": "minecraft:recovery_compass"
+    },
+    "E": {
+      "item": "minecraft:elytra"
+    },
+    "B": {
+      "item": "minecraft:beacon"
+    },
+    "D": {
+      "item": "minecraft:dragon_egg"
+    },
+    "N": {
+      "item": "minecraft:netherite_block"
+    },
+    "T": {
+      "item": "minecraft:tide_armor_trim_smithing_template"
+    },
+    "M": {
+      "item": "minecraft:sponge"
+    },
+    "W": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:none",
+        "enchantments": [
+          {
+            "id": "minecraft:unbreaking",
+            "lvl": 3
+          },
+          {
+            "id": "minecraft:sweeping",
+            "lvl": 3
+          },
+          {
+            "id": "minecraft:power",
+            "lvl": 3
+          }
+        ]
+      }
+    }
+  },
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

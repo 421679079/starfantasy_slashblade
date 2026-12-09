@@ -1,0 +1,39 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.starfantasy.slashart.mixin",
+  "refmap": "starfantasy_slashblade.refmap.json",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "CarveBladeStateMixin",
+    "CircleSlashMixin",
+    "DriveMixin",
+    "EntityAbstractSummonedSwordAccessor",
+    "EntityDriveDamageMixin",
+    "ItemSlashBladeMixin",
+    "PolestarNameMixin",
+    "JudgementCutMixin",
+    "SlashArtActionLockMixin",
+    "SlashEffectVisualMixin",
+    "XDriveExComboMixin",
+    "XDriveExMovementMixin",
+    "CinematicMovementPacketMixin",
+    "LightWingsCollisionAccess",
+    "LightWingsTravelMixin"
+  ],
+  "client": [
+    "BearSuperCameraMixin",
+    "HeavenfallPlayerAnimationMixin",
+    "HeavenfallYsmComboMixin",
+    "HeavenfallYsmAnimationMixin",
+    "HeavenfallYsmMotionEntryMixin",
+    "SlashArtYsmTrackMixin",
+    "XDriveExSuperRenderPoseMixin",
+    "XDriveExSuperBodyRotationMixin",
+    "BearBladeRainMixin",
+    "LightWingsRenderPoseMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

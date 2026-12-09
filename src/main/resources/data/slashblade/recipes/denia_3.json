@@ -1,0 +1,42 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:denia_3",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:denia_2",
+        "refine": 50
+      }
+    },
+    "N": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "W": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "D": {
+      "item": "minecraft:dragon_breath"
+    },
+    "T": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "C": {
+      "item": "minecraft:end_crystal"
+    }
+  },
+  "pattern": [
+    "NWE",
+    "DSD",
+    "TCE"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

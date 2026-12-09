@@ -1,0 +1,175 @@
+{
+  "curtain_collapse": {
+    "sounds": ["star_fantasy:death_explosion"]
+  },
+  "exostrider_summon": {
+    "sounds": [
+      "star_fantasy:exostrider_summon"
+    ]
+  },
+  "exostrider_cast": {
+    "sounds": [
+      "star_fantasy:exostrider_cast"
+    ]
+  },
+  "sakura_end_burst": {
+    "sounds": [
+      {
+        "name": "star_fantasy_library:cage_burst",
+        "stream": false
+      }
+    ]
+  },
+  "sakura_end_1": {
+    "sounds": [
+      {
+        "name": "star_fantasy_library:cage_cast",
+        "stream": false
+      }
+    ]
+  },
+  "sakura_end_2": {
+    "sounds": [
+      {
+        "name": "star_fantasy_library:cage_form",
+        "stream": false
+      }
+    ]
+  },
+  "sakura_end_3": {
+    "sounds": [
+      {
+        "name": "star_fantasy:sakura_end_3",
+        "stream": false
+      }
+    ]
+  },
+  "dimensionalslash_1": {
+    "sounds": [
+      {
+        "name": "star_fantasy:dimensionalslash_1",
+        "stream": false
+      }
+    ]
+  },
+  "dimensionalslash_2": {
+    "sounds": [
+      {
+        "name": "star_fantasy:dimensionalslash_2",
+        "stream": false
+      }
+    ]
+  },
+  "black_hole_1": {
+    "sounds": [
+      {
+        "name": "star_fantasy:black_hole_1",
+        "stream": false
+      }
+    ]
+  },
+  "black_hole_2": {
+    "sounds": [
+      {
+        "name": "star_fantasy:black_hole_2",
+        "stream": false
+      }
+    ]
+  },
+  "x_drive_final_super_1": {
+    "sounds": [
+      {
+        "name": "star_fantasy:x_drive_final_super_1",
+        "stream": false
+      }
+    ]
+  },
+  "x_drive_final_super_2": {
+    "sounds": [
+      {
+        "name": "star_fantasy:x_drive_final_super_2",
+        "stream": false
+      }
+    ]
+  },
+  "x_drive_final_super_3": {
+    "sounds": [
+      {
+        "name": "star_fantasy:x_drive_final_super_3",
+        "stream": false
+      }
+    ]
+  },
+  "sword_attack_1": {
+    "sounds": [
+      {
+        "name": "star_fantasy_library:star_arrow_cast",
+        "stream": false
+      }
+    ]
+  },
+  "sword_attack_2": {
+    "sounds": [
+      {
+        "name": "star_fantasy_library:star_arrow_final",
+        "stream": false
+      }
+    ]
+  },
+  "sector_slash_drive": {
+    "sounds": [
+      {
+        "name": "star_fantasy:sector_slash_drive",
+        "stream": false
+      }
+    ]
+  },
+  "lightning_slash": {
+    "sounds": [
+      {
+        "name": "star_fantasy:lightning_slash",
+        "stream": false
+      }
+    ]
+  },
+  "firefly_burst": {
+    "sounds": [
+      {
+        "name": "star_fantasy:firefly_burst",
+        "stream": false
+      }
+    ]
+  },
+  "firefly_slash": {
+    "sounds": [
+      {
+        "name": "star_fantasy:firefly_slash",
+        "stream": false
+      }
+    ]
+  },
+  "firefly_slash_combo": {
+    "sounds": [
+      {
+        "name": "star_fantasy:firefly_slash_combo",
+        "stream": false
+      }
+    ]
+  },
+  "bear_cast": {
+    "sounds": [
+      "star_fantasy:bear_their_names/burst_1"
+    ]
+  },
+  "bear_burst": {
+    "sounds": [
+      "star_fantasy:bear_their_names/burst_2"
+    ]
+  },
+  "banquet_claw": {
+    "sounds": [{"name": "star_fantasy_library:longhand_attack_01", "type": "event"}]
+  },
+  "defier_thorn_sword_fall": {
+    "sounds": [{"name": "star_fantasy:defier_thorn/sword_fall", "stream": false}]
+  }
+}

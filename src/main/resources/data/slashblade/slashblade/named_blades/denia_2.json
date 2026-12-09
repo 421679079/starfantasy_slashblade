@@ -1,0 +1,30 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:sweeping",
+      "lvl": 4
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    }
+  ],
+  "name": "slashblade:denia_2",
+  "properties": {
+    "attack_base": 6.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:judgement_cut_ex",
+    "special_effects": [
+      "star_fantasy:fire_blade"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 16758725,
+    "texture": "slashblade:model/denia_2.png"
+  }
+}

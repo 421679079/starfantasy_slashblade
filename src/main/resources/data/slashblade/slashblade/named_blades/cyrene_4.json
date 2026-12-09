@@ -1,0 +1,30 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 10
+    },
+    {
+      "id": "minecraft:power",
+      "lvl": 10
+    }
+  ],
+  "name": "slashblade:cyrene_4",
+  "properties": {
+    "attack_base": 8.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:sword_attack_super",
+    "special_effects": [
+      "star_fantasy:somany_sword_ex"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 16711863,
+    "texture": "slashblade:model/cyrene_4.png"
+  }
+}

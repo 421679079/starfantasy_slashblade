@@ -1,0 +1,21 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "name": "slashblade:march7th_4_ex",
+  "properties": {
+    "attack_base": 6.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:sakura_end_super",
+    "special_effects": [
+      "star_fantasy:percent_hp_damage_ex",
+      "star_fantasy:wither_drive_ex"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 16711680,
+    "texture": "slashblade:model/march7th_4_ex.png"
+  }
+}

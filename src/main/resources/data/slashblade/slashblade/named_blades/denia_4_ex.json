@@ -1,0 +1,20 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "name": "slashblade:denia_4_ex",
+  "properties": {
+    "attack_base": 8.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:dimensional_slash_ex",
+    "special_effects": [
+      "star_fantasy:banquet"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 139,
+    "texture": "slashblade:model/denia_4_ex.png"
+  }
+}

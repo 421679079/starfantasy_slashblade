@@ -1,0 +1,45 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:march7th_3",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:march7th_2",
+        "refine": 100
+      }
+    },
+    "C": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "W": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "K": {
+      "item": "minecraft:shulker_shell"
+    },
+    "L": {
+      "item": "minecraft:dragon_breath"
+    },
+    "N": {
+      "item": "minecraft:echo_shard"
+    },
+    "E": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "H": {
+      "item": "minecraft:end_crystal"
+    }
+  },
+  "pattern": [
+    "CWK",
+    "HSH",
+    "LNE"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

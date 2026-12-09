@@ -1,0 +1,110 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+    id 'org.spongepowered.mixin' version '0.7.+'
+}
+
+group = mod_group_id
+version = mod_version
+
+base {
+    archivesName = archives_base_name
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+}
+
+def depsDir = file(providers.gradleProperty('publicDepsDir').getOrElse('libs'))
+repositories {
+    flatDir { dirs depsDir }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    implementation fg.deobf('local:star_fantasy_library:0.3.17')
+    implementation fg.deobf('local:SlashBladeResharped-1.20.1:1.9.67')
+    implementation fg.deobf('local:geckolib-forge-1.20.1:4.8.4')
+    compileOnly fg.deobf('local:player-animation-lib-forge:1.0.2-rc1+1.20')
+    compileOnly files(provider {
+        zipTree(new File(depsDir, 'geckolib-forge-1.20.1-4.8.4.jar')).matching {
+            include 'META-INF/jarjar/mclib-20.jar'
+        }.singleFile
+    })
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+}
+
+def contentMixinConfigs = [
+        "${mod_id}.mixins.json",
+        "${mod_id}.resharped_1_9_67.mixins.json",
+        "${mod_id}.cataclysm_3_31.mixins.json"
+]
+
+mixin {
+    add sourceSets.main, "${mod_id}.refmap.json"
+    contentMixinConfigs.each { config it }
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            forge_version          : forge_version,
+            forge_version_range    : forge_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : mod_authors,
+                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
+                'MixinConfigs'            : contentMixinConfigs.join(',')
+        ])
+    }
+
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+    options.incremental = false
+}
+
+tasks.named('jar', Jar).configure {
+    from('LICENSE')
+    doLast {
+        new java.util.zip.ZipFile(archiveFile.get().asFile).withCloseable { archive ->
+            def entry = archive.getEntry("${mod_id}.refmap.json")
+            if (entry == null || !new groovy.json.JsonSlurper().parse(archive.getInputStream(entry)).mappings) {
+                throw new GradleException("${mod_id} jar is missing Mixin reference mappings")
+            }
+        }
+    }
+}

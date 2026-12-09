@@ -1,0 +1,9 @@
+{
+  "sources": [
+    { "type": "minecraft:single", "resource": "star_fantasy_library:effect/black_fire/black_fire_00" },
+    { "type": "minecraft:single", "resource": "star_fantasy_library:effect/black_fire/black_fire_01" },
+    { "type": "minecraft:single", "resource": "star_fantasy_library:effect/black_fire/black_fire_02" },
+    { "type": "minecraft:single", "resource": "star_fantasy_library:effect/black_fire/black_fire_03" },
+    { "type": "minecraft:single", "resource": "star_fantasy_library:effect/black_fire/black_fire_04" }
+  ]
+}

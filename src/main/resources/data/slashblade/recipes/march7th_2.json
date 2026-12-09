@@ -1,0 +1,45 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:march7th_2",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:march7th_1",
+        "refine": 20
+      }
+    },
+    "H": {
+      "item": "minecraft:diamond"
+    },
+    "K": {
+      "item": "minecraft:emerald"
+    },
+    "U": {
+      "item": "minecraft:blaze_rod"
+    },
+    "C": {
+      "item": "minecraft:ender_pearl"
+    },
+    "V": {
+      "item": "minecraft:ghast_tear"
+    },
+    "E": {
+      "item": "minecraft:magma_cream"
+    },
+    "M": {
+      "item": "minecraft:phantom_membrane"
+    }
+  },
+  "pattern": [
+    "HKH",
+    "USC",
+    "VEM"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

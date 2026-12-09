@@ -1,0 +1,30 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:looting",
+      "lvl": 4
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 3
+    }
+  ],
+  "name": "slashblade:herta_2",
+  "properties": {
+    "attack_base": 8.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:circle_slash",
+    "special_effects": [
+      "star_fantasy:blade_drive"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/named/sange/sange.obj",
+    "summon_sword_color": 4260050,
+    "texture": "slashblade:model/herta_2.png"
+  }
+}

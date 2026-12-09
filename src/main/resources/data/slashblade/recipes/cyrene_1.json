@@ -1,0 +1,43 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:cyrene_1",
+  "category": "equipment",
+  "key": {
+    "F": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "slashblade:slashblade"
+    },
+    "R": {
+      "item": "minecraft:gold_ingot"
+    },
+    "E": {
+      "item": "minecraft:copper_ingot"
+    },
+    "I": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "B": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "O": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "minecraft:quartz"
+    },
+    "T": {
+      "item": "minecraft:feather"
+    }
+  },
+  "pattern": [
+    "REO",
+    "FSC",
+    "BIT"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

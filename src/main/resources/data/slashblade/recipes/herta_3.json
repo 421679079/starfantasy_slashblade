@@ -1,0 +1,47 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:herta_3",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "B": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "C": {
+      "item": "minecraft:shulker_shell"
+    },
+    "D": {
+      "item": "minecraft:dragon_breath"
+    },
+    "E": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:herta_2"
+      }
+    },
+    "F": {
+      "item": "minecraft:echo_shard"
+    },
+    "G": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "H": {
+      "item": "minecraft:end_crystal"
+    },
+    "I": {
+      "item": "minecraft:sculk_catalyst"
+    }
+  },
+  "pattern": [
+    "FBC",
+    "DAI",
+    "EHG"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

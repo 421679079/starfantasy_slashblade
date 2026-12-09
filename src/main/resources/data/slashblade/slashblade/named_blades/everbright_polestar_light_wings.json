@@ -1,0 +1,21 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [],
+  "name": "slashblade:everbright_polestar_light_wings",
+  "properties": {
+    "attack_base": 15.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:heavenfall",
+    "special_effects": [
+      "star_fantasy:light_wings"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/everbright_polestar.obj",
+    "summon_sword_color": 13668570,
+    "texture": "slashblade:model/everbright_polestar.png"
+  }
+}

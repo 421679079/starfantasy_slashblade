@@ -1,0 +1,30 @@
+{
+  "creativeGroup": "star_fantasy:slashblade",
+  "enchantments": [
+    {
+      "id": "minecraft:sharpness",
+      "lvl": 10
+    },
+    {
+      "id": "minecraft:unbreaking",
+      "lvl": 10
+    }
+  ],
+  "name": "slashblade:miyabi_4",
+  "properties": {
+    "attack_base": 10.0,
+    "max_damage": 200,
+    "slash_art": "star_fantasy:sector_slash_drive_final",
+    "special_effects": [
+      "star_fantasy:explosion_sword_ex"
+    ],
+    "sword_type": [
+      "bewitched"
+    ]
+  },
+  "render": {
+    "model": "slashblade:model/miyabi.obj",
+    "summon_sword_color": 21503,
+    "texture": "slashblade:model/miyabi.png"
+  }
+}

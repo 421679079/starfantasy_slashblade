@@ -1,0 +1,42 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:miyabi_4",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:miyabi_3",
+        "refine": 200
+      }
+    },
+    "A": {
+      "item": "minecraft:nether_star"
+    },
+    "L": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "K": {
+      "item": "minecraft:beacon"
+    },
+    "F": {
+      "item": "minecraft:conduit"
+    },
+    "G": {
+      "item": "minecraft:elytra"
+    },
+    "H": {
+      "item": "minecraft:dragon_head"
+    }
+  },
+  "pattern": [
+    "AHA",
+    "KSF",
+    "GLG"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

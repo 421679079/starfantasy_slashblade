@@ -1,0 +1,45 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:miyabi_2",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:miyabi_1",
+        "refine": 20
+      }
+    },
+    "F": {
+      "item": "minecraft:diamond"
+    },
+    "K": {
+      "item": "minecraft:emerald"
+    },
+    "N": {
+      "item": "minecraft:blaze_rod"
+    },
+    "M": {
+      "item": "minecraft:ender_pearl"
+    },
+    "H": {
+      "item": "minecraft:ghast_tear"
+    },
+    "C": {
+      "item": "minecraft:magma_cream"
+    },
+    "A": {
+      "item": "minecraft:phantom_membrane"
+    }
+  },
+  "pattern": [
+    "FKN",
+    "MSM",
+    "HCA"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}

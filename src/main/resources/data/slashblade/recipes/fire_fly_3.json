@@ -1,0 +1,45 @@
+{
+  "type": "slashblade:shaped_blade",
+  "blade": "slashblade:fire_fly_3",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "type": "slashblade:blade",
+      "item": "slashblade:slashblade",
+      "request": {
+        "name": "slashblade:fire_fly_2",
+        "refine": 50
+      }
+    },
+    "B": {
+      "item": "minecraft:netherite_scrap"
+    },
+    "C": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "D": {
+      "item": "minecraft:shulker_shell"
+    },
+    "E": {
+      "item": "minecraft:dragon_breath"
+    },
+    "F": {
+      "item": "minecraft:echo_shard"
+    },
+    "G": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "H": {
+      "item": "minecraft:end_crystal"
+    }
+  },
+  "pattern": [
+    "BCD",
+    "EAH",
+    "FGF"
+  ],
+  "result": {
+    "item": "slashblade:slashblade"
+  },
+  "show_notification": true
+}
